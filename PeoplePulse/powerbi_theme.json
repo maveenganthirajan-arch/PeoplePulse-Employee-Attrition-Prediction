@@ -1,0 +1,13 @@
+{
+  "name": "PeoplePulse",
+  "dataColors": ["#14b8a6", "#38bdf8", "#fb7185", "#fbbf24", "#2dd4bf", "#818cf8", "#115e59", "#0ea5e9"],
+  "background": "#07111f",
+  "foreground": "#e2f4f1",
+  "tableAccent": "#14b8a6",
+  "visualStyles": {
+    "*": {"*": {
+      "background": [{"color": {"solid": {"color": "#0e1f36"}}, "transparency": 0}],
+      "title": [{"fontColor": {"solid": {"color": "#e2f4f1"}}}]
+    }}
+  }
+}
